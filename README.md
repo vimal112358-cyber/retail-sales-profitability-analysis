@@ -39,14 +39,17 @@ retail-sales-profitability-analysis/
 │   └── README.md
 │
 ├── dashboards/
-│   └── Dashboard_Preview.png
+│   ├── README.md
+│   └── screenshots/
+│       ├── retail_sales_dashboard_overview.png
+│       ├── regional_analysis.png
+│       ├── category_analysis.png
+│       ├── subcategory_analysis.png
+│       ├── customer_segment_analysis.png
+│       └── customer_product_analysis.png
 │
 ├── reports/
-│   └── Retail_Sales_Profitability_Portfolio_Presentation.pptx
-│
 ├── data/
-│   └── README.md
-│
 ├── README.md
 └── .gitignore
 ```
@@ -110,6 +113,32 @@ The Google Sheets dashboard includes:
 - Customer segment comparisons.
 - Top and bottom performing products.
 - Interactive filters for Region, Category, Customer Segment and Order Date.
+
+## Dashboard Screenshots
+
+### 1. Complete Dashboard Overview
+
+![Retail Sales Dashboard Overview](dashboards/screenshots/retail_sales_dashboard_overview.png)
+
+### 2. Regional Performance Analysis
+
+![Regional Analysis](dashboards/screenshots/regional_analysis.png)
+
+### 3. Product Category Performance
+
+![Category Analysis](dashboards/screenshots/category_analysis.png)
+
+### 4. Product Subcategory Performance
+
+![Subcategory Analysis](dashboards/screenshots/subcategory_analysis.png)
+
+### 5. Customer Segment Analysis
+
+![Customer Segment Analysis](dashboards/screenshots/customer_segment_analysis.png)
+
+### 6. Customer and Product Performance
+
+![Customer Product Analysis](dashboards/screenshots/customer_product_analysis.png)
 
 ## Data and Reproducibility
 
