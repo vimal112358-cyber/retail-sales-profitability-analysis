@@ -156,6 +156,14 @@ To reproduce the analysis:
 
 The principal dashboard analysis excludes December 2026 because it is an incomplete reporting month.
 
+## Project Presentation
+
+Explore the complete project presentation covering
+the methodology, analysis, key findings and
+business recommendations.
+
+[View Project Presentation](reports/Retail_Sales_Profitability_Portfolio_Presentation.pptx)
+
 ## Conclusion
 
 This project demonstrates how retail transaction data can be transformed into actionable business insights through exploratory data analysis, statistical analysis and interactive visualization.
