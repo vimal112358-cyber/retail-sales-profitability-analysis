@@ -1,10 +1,18 @@
 # Retail Sales & Profitability Analysis
 
+![Project Status](https://img.shields.io/badge/Status-Completed-success)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Google Sheets](https://img.shields.io/badge/Dashboard-Google%20Sheets-green)
+
 ## Project Overview
 
 This project explores retail sales transaction data to evaluate business performance, identify profitability trends, understand customer purchasing behaviour, and uncover opportunities for improving business performance.
 
 The analysis was performed using Python and its data analysis libraries, while Google Sheets was used to develop an interactive business intelligence dashboard.
+
+## Python Analysis
+
+[View the complete Python analysis notebook](notebooks/Retail_Sales_Profitability_Analysis_Final.ipynb)
 
 ## Project Objectives
 
@@ -41,6 +49,7 @@ retail-sales-profitability-analysis/
 ├── dashboards/
 │   ├── README.md
 │   └── screenshots/
+│       ├── README.md
 │       ├── retail_sales_dashboard_overview.png
 │       ├── regional_analysis.png
 │       ├── category_analysis.png
@@ -49,12 +58,16 @@ retail-sales-profitability-analysis/
 │       └── customer_product_analysis.png
 │
 ├── reports/
-├── data/
+│   └── Retail_Sales_Profitability_Portfolio_Presentation.pptx
+│
 ├── README.md
 └── .gitignore
 ```
 
-*The dashboard preview and supporting files will be added as they are prepared. The raw dataset is not included in this repository.*
+*The dashboard screenshots and project presentation
+are included in this repository.
+
+The original raw dataset is intentionally excluded.*
 
 ## Key Performance Indicators
 
@@ -103,6 +116,8 @@ The completed-period analysis (January 2023 – November 2026) produced the foll
 6. Monitor sales and profitability through regular dashboard reporting.
 
 ## Interactive Dashboard
+
+[View Interactive Dashboard](https://docs.google.com/spreadsheets/d/1XG2CB9XQ4zPHEJCOCYaEItQXNfRfrKkY0sZuz6zJ5lQ/edit?usp=sharing)
 
 The Google Sheets dashboard includes:
 
@@ -172,6 +187,10 @@ It highlights the importance of evaluating profitability alongside revenue, exam
 
 ---
 
-**Project:** Retail Sales & Profitability Analysis  
+---
+
+**Project:** Retail Sales & Profitability Analysis
+
 **Author:** Vimal Amoo Lal
+
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn and Google Sheets
