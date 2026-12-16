@@ -12,7 +12,7 @@ The analysis was performed using Python and its data analysis libraries, while G
 
 ## Python Analysis
 
-[View the complete Python analysis notebook](notebooks/Retail_Sales_Profitability_Analysis_Final.ipynb)
+[View the complete Python analysis notebook](notebooks/Retail_Sales_Profitability_Analysis_Final_Public.ipynb)
 
 ## Project Objectives
 
@@ -43,7 +43,7 @@ The analysis was performed using Python and its data analysis libraries, while G
 retail-sales-profitability-analysis/
 │
 ├── notebooks/
-│   ├── Retail_Sales_Profitability_Analysis_Final.ipynb
+│   ├── Retail_Sales_Profitability_Analysis_Final_Public.ipynb
 │   └── README.md
 │
 ├── dashboards/
