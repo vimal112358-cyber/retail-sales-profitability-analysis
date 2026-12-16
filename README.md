@@ -47,7 +47,6 @@ retail-sales-profitability-analysis/
 │   └── README.md
 │
 ├── dashboards/
-│   ├── README.md
 │   └── screenshots/
 │       ├── README.md
 │       ├── retail_sales_dashboard_overview.png
@@ -157,19 +156,24 @@ The Google Sheets dashboard includes:
 
 ## Data and Reproducibility
 
-The raw dataset is not included in this repository.
+The original dataset is not included in this repository.
 
-The Python notebook requires the original dataset in Excel format, containing the `Original_Data` worksheet.
+The analysis requires the original Excel workbook containing
+the `Original_Data` worksheet.
 
 To reproduce the analysis:
 
-1. Obtain the source dataset.
-2. Place it in the appropriate local or Google Drive folder.
+1. Obtain the source Excel dataset.
+2. Place it in your Google Drive project folder.
 3. Update the `DATA_PATH` variable in the notebook.
-4. Open the notebook in Google Colab or Jupyter Notebook.
-5. Execute the cells sequentially.
+4. Mount Google Drive if running in Google Colab.
+5. Execute the notebook cells sequentially.
 
-The principal dashboard analysis excludes December 2026 because it is an incomplete reporting month.
+The principal analysis covers January 2023
+through November 2026.
+
+December 2026 is excluded because it represents
+an incomplete reporting period.
 
 ## Project Presentation
 
